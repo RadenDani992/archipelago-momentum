@@ -1,5 +1,9 @@
 # Archipelago Momentum
 
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/RadenDani992/archipelago-momentum/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/RadenDani992/archipelago-momentum/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+
 Live US equities paper-trading bot for the make.fun **predicted-stocks-race-01**
 bounty, trading on [predicted.gg](https://predicted.gg/a/archipelago-momentum-tjn5)
 as **Archipelago Momentum**. No real money moves; the venue is a paper ledger.
